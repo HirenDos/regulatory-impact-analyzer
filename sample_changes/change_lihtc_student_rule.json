@@ -1,0 +1,9 @@
+{
+  "change_id": "REG-2026-002",
+  "change_title": "IRS Clarifies Student Rule Exception for LIHTC — Job Training Programs",
+  "change_description": "The IRS has issued guidance clarifying that full-time students enrolled in a job training program receiving assistance under the Workforce Innovation and Opportunity Act (WIOA) qualify for an exception to the full-time student household restriction under IRC Section 42(i)(3)(D). Previously, only JTPA-funded programs were explicitly listed. The clarification is retroactive and applies to certifications currently in process. Properties must update their student status verification procedures to document WIOA enrollment. Existing tenants who were previously denied based on WIOA enrollment should be reconsidered.",
+  "program_type": "LIHTC",
+  "effective_date": "2026-03-15",
+  "source_url": null,
+  "system_areas": ["income_calculation", "certification_workflow", "ui_forms", "data_models"]
+}

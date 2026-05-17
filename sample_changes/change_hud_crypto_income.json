@@ -1,0 +1,9 @@
+{
+  "change_id": "REG-2026-003",
+  "change_title": "HUD Issues Guidance on Cryptocurrency as Countable Income for Section 8",
+  "change_description": "HUD has issued a notice clarifying that cryptocurrency holdings and income must be counted for purposes of income determination under the Section 8 HCV and Project-Based programs. Cryptocurrency held in wallets is treated as an asset and imputed income must be calculated using the passbook rate on the current fair market value. Cryptocurrency received as income (staking rewards, mining income, trading gains) is counted as periodic income and must be annualized based on the prior 12-month history. Properties must update their TIC procedures to include cryptocurrency asset and income verification. A new verification method must be documented for cryptocurrency holdings.",
+  "program_type": "HUD",
+  "effective_date": "2026-04-01",
+  "source_url": null,
+  "system_areas": null
+}

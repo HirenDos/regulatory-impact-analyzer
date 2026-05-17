@@ -1,0 +1,9 @@
+{
+  "change_id": "REG-2026-005",
+  "change_title": "USDA Rural Development Updates Asset Imputed Income Threshold — RD Handbook 3560",
+  "change_description": "USDA Rural Development has updated the asset imputed income threshold in HB-1-3560 Chapter 6. Previously, imputed income from assets was only required when total household assets exceeded $5,000. The new threshold is $2,500. This change affects all RD Section 515 and 538 properties. For households with assets between $2,500 and $5,000, owners must now calculate and include asset imputed income using the current passbook rate. The change is effective for all certifications completed on or after July 1, 2026. Properties must update their TIC procedures and recalculate income for any households with assets in this range currently undergoing annual recertification.",
+  "program_type": "RD",
+  "effective_date": "2026-07-01",
+  "source_url": "https://www.rd.usda.gov/resources/directives/handbooks",
+  "system_areas": null
+}

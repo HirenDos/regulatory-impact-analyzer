@@ -1,0 +1,9 @@
+{
+  "change_id": "REG-2026-004",
+  "change_title": "CTCAC Updates Utility Allowance Methodology — CUAC Now Required for New Projects",
+  "change_description": "The California Tax Credit Allocation Committee has updated Part 3.4 of the Compliance Manual to require that all new LIHTC projects placed in service after January 1, 2026 use the California Utility Allowance Calculator (CUAC) methodology rather than the Public Housing Authority (PHA) utility schedule. Existing projects may continue using their current approved methodology through their next scheduled utility allowance review. The CUAC methodology requires unit-specific data inputs including building type, climate zone, unit size, and utility type. Projects switching to CUAC must submit updated utility allowances to CTCAC within 90 days of their next annual compliance review.",
+  "program_type": "CTCAC",
+  "effective_date": "2026-01-01",
+  "source_url": "https://www.treasurer.ca.gov/ctcac/compliance.asp",
+  "system_areas": ["rent_calculation", "ui_forms", "reporting", "data_models"]
+}
